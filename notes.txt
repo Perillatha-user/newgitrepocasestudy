@@ -1,3 +1,7 @@
+<<<<<<< HEAD
 Student notes
 Linear equations
 Environmental science
+=======
+"Adjectives" 
+>>>>>>> branchenglish
